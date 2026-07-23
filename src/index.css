@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dawn-pink: #F2E8E4;
+  --color-pearl-bush: #EADDD7;
+  --color-dawn-pink-92: rgba(242, 232, 228, 0.92);
+  --color-tawny-port: #6B2737;
+  --color-heavy-metal: #2C3C2E;
+  --color-cocoa-brown: #2A2420;
+  --color-soya-bean: #5B524B;
+  --color-sandstone: #7A7168;
+  --color-merlin: #3A332E;
+  --color-armadillo: #4A423C;
+  --color-sisal: #D8CFC5;
+  --color-careys-pink: #D8A8B4;
+  --color-pearl-bush-solid: #F7F1EC;
+  --color-boulder: #757575;
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Work Sans', sans-serif;
+}
+
+/* Floral background patterns — use at 15-25% opacity */
+.bg-floral-pattern {
+  background-image: url('/floral-pattern.svg');
+  background-size: 200px 200px;
+  background-repeat: repeat;
+}
+
+.bg-floral-pattern-cover {
+  background-image: url('/floral-pattern.svg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-floral-corner-tl {
+  background-image: url('/floral-corner.svg');
+  background-size: 180px 180px;
+  background-repeat: no-repeat;
+  background-position: top left;
+}
+
+.bg-floral-corner-br {
+  background-image: url('/floral-corner.svg');
+  background-size: 180px 180px;
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  transform: rotate(180deg);
+}
+
+/* Photo placeholder — replace gradient with real image */
+/* 
+  INSTRUKCJA:
+  1. Pobierz zdjęcie do public/images/nazwa.jpg
+  2. Zamień poniższy gradient na:
+     background-image: url('/images/nazwa.jpg');
+     background-size: cover;
+     background-position: center;
+*/
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: linear-gradient(0deg, #F2E8E4, #F2E8E4), #FFFFFF;
+    color: #2C3C2E;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}

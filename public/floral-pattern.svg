@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" opacity="0.2">
+  <!-- Branch with leaves pattern -->
+  <g stroke="#3F5443" stroke-width="1.2" fill="none">
+    <!-- Main branch -->
+    <path d="M10 190 Q50 150 80 120 Q100 100 130 80 Q150 65 180 30" stroke-width="1.5"/>
+    
+    <!-- Leaves on branch -->
+    <ellipse cx="45" cy="158" rx="12" ry="6" transform="rotate(-40 45 158)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="75" cy="128" rx="14" ry="7" transform="rotate(-35 75 128)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="108" cy="100" rx="11" ry="5.5" transform="rotate(-30 108 100)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="140" cy="72" rx="13" ry="6.5" transform="rotate(-25 140 72)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="168" cy="42" rx="10" ry="5" transform="rotate(-20 168 42)" fill="#3F5443" fill-opacity="0.08"/>
+    
+    <!-- Small flowers -->
+    <circle cx="60" cy="145" r="4" fill="#D8A8B4" fill-opacity="0.3"/>
+    <circle cx="56" cy="142" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="64" cy="142" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="58" cy="148" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="62" cy="148" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    
+    <circle cx="125" cy="88" r="4" fill="#D8A8B4" fill-opacity="0.3"/>
+    <circle cx="121" cy="85" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="129" cy="85" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="123" cy="91" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="127" cy="91" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    
+    <!-- Small bud -->
+    <circle cx="160" cy="50" r="3" fill="#6B2737" fill-opacity="0.15"/>
+    <path d="M158 48 Q160 44 162 48" stroke="#6B2737" stroke-width="0.8" fill="none" opacity="0.2"/>
+  </g>
+  
+  <!-- Second branch (mirrored, bottom-right corner) -->
+  <g stroke="#3F5443" stroke-width="1.2" fill="none" transform="rotate(180 100 100)">
+    <path d="M10 190 Q50 150 80 120 Q100 100 130 80 Q150 65 180 30" stroke-width="1.5"/>
+    <ellipse cx="45" cy="158" rx="12" ry="6" transform="rotate(-40 45 158)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="75" cy="128" rx="14" ry="7" transform="rotate(-35 75 128)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="108" cy="100" rx="11" ry="5.5" transform="rotate(-30 108 100)" fill="#3F5443" fill-opacity="0.08"/>
+    <ellipse cx="140" cy="72" rx="13" ry="6.5" transform="rotate(-25 140 72)" fill="#3F5443" fill-opacity="0.08"/>
+    
+    <circle cx="60" cy="145" r="4" fill="#D8A8B4" fill-opacity="0.3"/>
+    <circle cx="56" cy="142" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="64" cy="142" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="58" cy="148" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    <circle cx="62" cy="148" r="3" fill="#D8A8B4" fill-opacity="0.2"/>
+    
+    <circle cx="125" cy="88" r="3.5" fill="#D8A8B4" fill-opacity="0.25"/>
+    <circle cx="121" cy="85" r="2.5" fill="#D8A8B4" fill-opacity="0.15"/>
+    <circle cx="129" cy="85" r="2.5" fill="#D8A8B4" fill-opacity="0.15"/>
+  </g>
+</svg>
