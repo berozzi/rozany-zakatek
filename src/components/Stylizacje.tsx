@@ -22,8 +22,10 @@ const realizations = [
     price: 'wycena indywidualna',
     meta: '💍 Bukiet + dekoracja sali',
     gradient: 'from-[#E3D3BE] to-[#C9AE87]',
+    bg: 'bg-[#E3D3BE]',
     emoji: '💒',
     image: '/images/stylization.jpg',
+    cover: true,
   },
 ];
 
@@ -51,11 +53,11 @@ export default function Stylizacje() {
               key={i}
               className="bg-white border border-cocoa-brown/14 rounded-[16px] md:rounded-[20px] flex flex-col overflow-hidden"
             >
-              <div className={`overflow-hidden ${r.bg ?? ''}`}>
+              <div className={`overflow-hidden h-[220px] md:h-[260px] ${r.bg ?? ''}`}>
                 <img
                   src={r.image}
                   alt={r.title}
-                  className="w-full h-full object-contain translate-y-[10px]"
+                  className={`w-full h-full ${r.cover ? 'object-cover' : 'object-contain'} translate-y-[10px]`}
                 />
               </div>
               {/* Body */}
